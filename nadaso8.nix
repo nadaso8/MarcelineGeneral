@@ -33,9 +33,6 @@
       pitivi
       mixxx
 
-      # Accounting
-      gnucash
-
       # Computing
       cbqn
       
