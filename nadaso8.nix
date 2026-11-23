@@ -13,6 +13,9 @@
       "lp"              # Give access to network scanners
     ];
     packages = with pkgs; [
+      # General CLI tools
+      entr
+
       # Chat
       discord
       signal-desktop
@@ -24,6 +27,10 @@
       obsidian
       typst
       typstyle
+
+      # SpellCheck
+      hunspell
+      hunspellDicts.en-us
 
       # Image editing
       krita
@@ -52,11 +59,17 @@
 
       # Minecraft
       prismlauncher
+
+      # EDA
+      kicad
     ];
     openssh.authorizedKeys.keys = [
       # Any ssh pubkeys that you want to give access to your account can go here
     ];
   };
+
+  # Enable to do file transfer to phone
+  programs.kdeconnect.enable=true;
 
   # Steam 
   programs.steam = {
