@@ -57,8 +57,8 @@
         ];
       })
 
-      # Minecraft
-      prismlauncher
+      # Game_Related 
+      prismlauncher  # Minecraft
 
       # EDA
       kicad
@@ -78,7 +78,7 @@
     dedicatedServer.openFirewall = true; # Open ports in the firewall for Source Dedicated Server
     localNetworkGameTransfers.openFirewall = true; # Open ports in the firewall for Steam Local Network Game Transfers
     extraCompatPackages = with pkgs; [
-      proton-ge-bin
+      unstable.proton-ge-bin
     ];
   };
 
