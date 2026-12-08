@@ -27,12 +27,10 @@
 
   # Nvidia Drivers
   hardware.nvidia = {
+    branch = "bleeding_edge";
     modesetting.enable = true;
-    powerManagement.enable = false;
-    powerManagement.finegrained = false;
-    open = false;
-    nvidiaSettings = true;
-    package = config.boot.kernelPackages.nvidiaPackages.stable;
+    powerManagement.enable = true;
+    open = true;
   };
 
   services.xserver.videoDrivers = [ "nvidia" ];
