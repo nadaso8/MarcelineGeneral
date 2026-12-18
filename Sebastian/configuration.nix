@@ -11,7 +11,7 @@
       ./hardware-configuration.nix
       ../base.nix
       ../nadaso8.nix
-      ../niri.nix
+      ../plasma.nix
     ];
 
   # Add Swap

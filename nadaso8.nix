@@ -27,6 +27,9 @@
       obsidian
       typst
       typstyle
+      kdePackages.skanpage
+      kdePackages.kate
+      kdePackages.okular
 
       # SpellCheck
       hunspell

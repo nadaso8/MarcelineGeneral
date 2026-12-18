@@ -9,6 +9,7 @@
     [
       # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      # Include other modules
       ../base.nix
       ../nadaso8.nix
       ../niri.nix
@@ -57,6 +58,8 @@
 
   environment.systemPackages = with pkgs; [
     brightnessctl
+    kdePackages.dolphin
+    kdePackages.ark
   ];
 
   # This setups a SSH server for remote access.
